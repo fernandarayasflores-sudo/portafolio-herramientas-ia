@@ -22,4 +22,4 @@ Estudio Ingeniería en IA y me interesa el \*\*procesamiento de lenguaje natural
 [¿Qué hay en la foto? · mi Space](https://huggingface.co/spaces/Fer0110/que-hay-en-la-foto/tree/main)
 ## Mi proyecto
 [Repositorio del equipo A1](https://github.com/doripil-cloud/in1050-B4-Transcripcion.git) · [Space del proyecto]
-(https:)
+(https://huggingface.co/spaces/doripil/whisper-small-transcriptor)

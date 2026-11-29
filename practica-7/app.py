@@ -38,4 +38,5 @@ interfaz = gr.Interface(
 )
 
 if __name__ == "__main__":
-    interfaz.launch()
+    interfaz.launch(share=True)
+    
